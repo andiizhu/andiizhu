@@ -1,6 +1,6 @@
 <h2> Hi! I'm Andii 👋🏻</h2>
 
-- 💻 Software Engineer | Product-Minded Builder  
+- 💻 Product-focused software engineer
 - 🌱 Currently building projects and studying leetcodes
 - 🤝 Open to collaboration on inclusive tech projects
 
