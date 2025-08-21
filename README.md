@@ -1,7 +1,7 @@
 <h2> Hi! I'm Andii 👋🏻</h2>
 
 - 💻 Software Engineer | Product-Minded Builder  
-- 🌱 Currently building projects and learning **Python**
+- 🌱 Currently building projects and studying leetcodes
 - 🤝 Open to collaboration on inclusive tech projects
 
 
